@@ -1,22 +1,22 @@
 {
   "name": "hexlet",
   "version": "1.0.0",
-  "type": "module",
   "description": "Мой первый проект на Хекслете",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "homepage": "https://github.com/alexfamous88/hexlet-js#readme",
+  "bugs": {
+    "url": "https://github.com/alexfamous88/hexlet-js/issues"
   },
+  "license": "ISC",
+  "author": "alexkrav88",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/alexfamous88/hexlet-js.git"
   },
-  "author": "alexkrav88",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/alexfamous88/hexlet-js/issues"
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "homepage": "https://github.com/alexfamous88/hexlet-js#readme",
   "dependencies": {
     "lodash": "^4.18.1"
   }
