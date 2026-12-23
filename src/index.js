@@ -6,3 +6,6 @@ const lastMember = (arr) => {
 };
 
 export default lastMember;
+
+let a = 5;
+a++;
